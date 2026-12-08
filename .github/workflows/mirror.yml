@@ -23,9 +23,9 @@ permissions:
 # the image by the digest the release records, the commit and the tag by the release's. Until then
 # the checks below stop every run.
 env:
-  ARCHIVE_IMAGE: ghcr.io/cyphras/cyphras-contracts/archive@sha256:89868b6f81dd3a3a2d61e0673a5a10a0214d0a87c93476cbb2e5868735523b53
-  CONTRACTS_COMMIT: 01e41cd76d481cba8ff1927927b5d735abf6d604
-  RELEASE_TAG: services-v1.1.0
+  ARCHIVE_IMAGE: ghcr.io/cyphras/cyphras-contracts/archive@sha256:8defbd30cd15b21234041313761d5cdbae56b5e485e3e3b39155c3c4c2ed3ece
+  CONTRACTS_COMMIT: 52e2ca87d2ab125db2e9db23a2d0f4fc365887c3
+  RELEASE_TAG: services-v1.3.2
   LEDGER_META: https://aws-public-blockchain.s3.us-east-2.amazonaws.com/v1.1/stellar/ledgers/pubnet
   WINDOW_LEDGERS: "17280"
   CROSSCHECK_BATCH: "30"
