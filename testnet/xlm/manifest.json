@@ -5,7 +5,7 @@
   "vault": "CDV4V6W4MGMEVYYXENX2QXZCID7NT2UGAH2EWEBO3JUHO47Q27J7NTLL",
   "deployLedger": 5012547,
   "windowLedgers": 17280,
-  "coveredTo": 6117119,
+  "coveredTo": 6134399,
   "windows": [
     {
       "start": 5011200,
@@ -721,6 +721,18 @@
       ],
       "nullifiers": 0,
       "bytes": 0
+    },
+    {
+      "start": 6117120,
+      "end": 6134399,
+      "events": 34,
+      "leaves": [
+        336,
+        348
+      ],
+      "nullifiers": 12,
+      "bytes": 17634,
+      "sha256": "bfac0298f79623819be8f1a51255138db76143c810f77914d76de7b61a60a005"
     }
   ],
   "producer": "cyphras-archive/services-v1.1.0"
