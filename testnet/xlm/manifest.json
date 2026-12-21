@@ -5,7 +5,7 @@
   "vault": "CDV4V6W4MGMEVYYXENX2QXZCID7NT2UGAH2EWEBO3JUHO47Q27J7NTLL",
   "deployLedger": 5012547,
   "windowLedgers": 17280,
-  "coveredTo": 6341759,
+  "coveredTo": 6359039,
   "windows": [
     {
       "start": 5011200,
@@ -859,6 +859,17 @@
     {
       "start": 6324480,
       "end": 6341759,
+      "events": 0,
+      "leaves": [
+        360,
+        360
+      ],
+      "nullifiers": 0,
+      "bytes": 0
+    },
+    {
+      "start": 6341760,
+      "end": 6359039,
       "events": 0,
       "leaves": [
         360,
